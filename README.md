@@ -13,7 +13,7 @@ Projeto foi desenvolvido na disciplina de Governança de TI do curso de **Sistem
 - Alinhamento estratégico
 - Seguimento de metas preestabelecidas
 
-## Prints
+## Print do Jogo
 <img width="958" height="538" alt="Captura de tela 2026-02-21 122651" src="https://github.com/user-attachments/assets/52141a27-bb11-4c07-bca5-689e0898b2cd" />
 
 ## O que aprendi
